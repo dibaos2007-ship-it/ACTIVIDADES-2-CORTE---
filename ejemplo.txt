@@ -1,0 +1,1 @@
+Este es un archivo de texto plano creado con Java y POO.
